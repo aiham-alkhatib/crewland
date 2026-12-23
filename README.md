@@ -19,6 +19,12 @@ members.
 It runs on [`claude-agent-sdk`](https://pypi.org/project/claude-agent-sdk/): the members are SDK
 subagents, and hooks on the Agent tool check each brief against the ledger before a member starts.
 
+[![Pirate Island at work: the org tree on the left, the porters carrying hand-offs in the middle](media/crewland-explainer-poster.jpg)](media/crewland-explainer.mp4)
+
+*A 75-second explainer, with voice and captions (`media/crewland-explainer.mp4`): the request, the
+two departments, the ledger refusing a busy member, the inside of one member, and the numbers of
+the real run below.*
+
 ## A real run, recorded
 
 `recordings/two-departments/` is one live run of the example job, unedited:
