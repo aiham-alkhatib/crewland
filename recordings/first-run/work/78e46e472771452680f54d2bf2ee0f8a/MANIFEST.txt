@@ -1,0 +1,3 @@
+README.md (28 lines): Usage docs for short_duration, with format rules, examples and error behaviour.
+duration.py (26 lines): Implementation of short_duration, which formats whole non-negative seconds as "42s", "3m 07s" or "1h 05m".
+test_duration.py (59 lines): unittest suite covering format examples, hour cap, and TypeError/ValueError cases for duration.py.

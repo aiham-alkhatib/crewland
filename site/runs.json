@@ -1,0 +1,23 @@
+{
+  "default": "two-departments",
+  "runs": {
+    "two-departments": {
+      "log": "../recordings/two-departments/run.jsonl",
+      "model": "claude-haiku-5-5",
+      "cost_usd": 0.0197,
+      "work": "work/ef287692947249508d72c3894517c4f1/"
+    },
+    "second-run": {
+      "log": "../recordings/second-run/run.jsonl",
+      "model": "claude-haiku-5-5",
+      "cost_usd": 0.0119,
+      "work": "work/131eb09b98904f9681aa75e9459aea82/"
+    },
+    "first-run": {
+      "log": "../recordings/first-run/run.jsonl",
+      "model": "claude-haiku-5-5",
+      "cost_usd": 0.0114,
+      "work": "work/78e46e472771452680f54d2bf2ee0f8a/"
+    }
+  }
+}

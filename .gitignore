@@ -1,0 +1,9 @@
+__pycache__/
+.venv/
+*.sqlite
+*.sqlite-*
+runs/
+results/
+!recordings/second-run/*/results/
+!recordings/two-departments/*/results/
+.env

@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en" dir="ltr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; script-src 'self'; style-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Crewland · a recorded run</title>
+<link rel="icon" href="brand/crewland-icon.svg" type="image/svg+xml">
+<link rel="icon" href="brand/crewland-icon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="brand/crewland-icon-180.png">
+<link rel="stylesheet" href="css/page.css">
+</head>
+<body>
+<nav class="org" aria-label="Company structure">
+  <div class="brand"><span data-t="brand">Crewland</span><time id="clk" dir="ltr"></time></div>
+  <p class="honest" id="honest"><b id="honest-kind"></b><span id="honest-meta"></span></p>
+  <h1 class="req" id="req" dir="auto"></h1>
+  <div class="mgr-note"><b data-t="managerDecided">Manager decided</b><span id="decision" dir="auto"></span></div>
+  <p class="skipped" id="skipped" hidden></p>
+  <div id="tree"></div>
+  <div id="legend"></div>
+</nav>
+<main>
+  <nav class="bar" role="tablist">
+    <button class="tab" role="tab" aria-selected="true" data-w="build"><small data-t="buildDept">Build department</small><span data-t="island">Pirate Island</span><em class="act" id="a-build" data-t-title="agentsWorking">0</em></button>
+    <button class="tab" role="tab" aria-selected="false" data-w="design"><small data-t="designDept">Design department</small><span data-t="city">Mermaid City</span><em class="act" id="a-design" data-t-title="agentsWorking">0</em></button>
+    <span class="sp"></span><div id="controls"></div>
+    <div class="lang"><button id="lang" class="lang-btn" data-t-title="langTitle"></button></div>
+  </nav>
+  <div class="scrub" id="scrub" dir="ltr"><div class="ticks" id="ticks"></div><input type="range" id="pos" min="0" max="1" step="0.05" value="0" data-t-title="scrub"></div>
+  <section class="stage" id="stage" dir="ltr">
+    <p class="line" id="line"><span id="line-dept"></span><span class="now" id="line-now" dir="auto"></span></p>
+    <canvas id="island"></canvas><canvas id="city" hidden></canvas>
+    <div class="loading" id="load" data-t="loading">Loading</div>
+  </section>
+</main>
+<script src="js/i18n.js"></script>
+<script src="js/lab.js"></script>
+<script src="js/run.js"></script>
+<script src="js/island-meta.js"></script>
+<script src="js/island.js"></script>
+<script src="js/mermaids.js"></script>
+<script src="js/panel.js"></script>
+<script src="js/page.js"></script>
+</body></html>
